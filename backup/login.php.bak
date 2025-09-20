@@ -1,0 +1,5 @@
+Backup do login.php original.
+
+<?php
+// ...existing code do login.php...
+?>

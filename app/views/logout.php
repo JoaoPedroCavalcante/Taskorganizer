@@ -26,6 +26,6 @@ if (isset($_COOKIE['remember_token'])) {
 session_destroy();
 
 // Redirecionar para página inicial
-header('Location: index.php');
+header('Location: ../../index.php');
 exit;
 ?>

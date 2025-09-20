@@ -1,0 +1,5 @@
+Backup do register.php original.
+
+<?php
+// ...existing code do register.php...
+?>
